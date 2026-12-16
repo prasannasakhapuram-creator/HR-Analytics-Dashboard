@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/badge/Domain-HR%20Analytics-blueviolet?style=for-the-badge" />
 </p>
 
-<p align="center"><img src="dashboard_image.PNG" alt="HR Analytics Dashboard" width="900">
+<p align="center"><img src="DASHBOARD.PNG" alt="HR Analytics Dashboard" width="900">
 </p>
 
 <p align="center">
