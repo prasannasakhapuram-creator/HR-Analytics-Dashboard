@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  🎥 <a href="HR_Dashboard_Demo.mp4"><b>Watch the Demo Video</b></a>
+  🎥 <a href="([PASTE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1UraSZuYrNtwq34bBFvkZ8M7pjYVQ_Lxw/view?usp=drive_link)"><b>Watch the Demo Video</b></a>
 </p>
 
 ---
