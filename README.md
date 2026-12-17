@@ -15,9 +15,7 @@
   <img src="HR_Attrition_Dashboard_image.PNG" alt="HR Analytics Dashboard" width="900">
 </p>
 
-<p align="center">
-  🎥 <a href="[https://drive.google.com/file/d/1UraSZuYrNtwq34bBFvkZ8M7pjYVQ_Lxw/view?usp=drive_link](https://drive.google.com/file/d/1Ck8xBOYXQraTdE-zQIaxF9tCuDnJ4KNT/view?usp=drive_link)"><b>Watch the Demo Video</b></a>
-</p>
+<a href="https://drive.google.com/file/d/1Ck8xBOYXQraTdE-zQIaxF9tCuDnJ4KNT/view?usp=drive_link"><b>Watch the Demo Video</b></a>
 
 ---
 
