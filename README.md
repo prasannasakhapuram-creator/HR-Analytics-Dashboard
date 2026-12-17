@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  🎥 <a href="https://drive.google.com/file/d/1UraSZuYrNtwq34bBFvkZ8M7pjYVQ_Lxw/view?usp=drive_link"><b>Watch the Demo Video</b></a>
+  🎥 <a href="[https://drive.google.com/file/d/1UraSZuYrNtwq34bBFvkZ8M7pjYVQ_Lxw/view?usp=drive_link](https://drive.google.com/file/d/1Ck8xBOYXQraTdE-zQIaxF9tCuDnJ4KNT/view?usp=drive_link)"><b>Watch the Demo Video</b></a>
 </p>
 
 ---
@@ -101,7 +101,7 @@ An interactive Power BI dashboard that shows **where** employee attrition is hig
 
 ## 👨‍💻 Author
 
-**Sakhapuram Prasanna**
+**Prasanna Sakhapuram**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prasanna-sakhapuram)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/prasannasakhapuram-creator)
