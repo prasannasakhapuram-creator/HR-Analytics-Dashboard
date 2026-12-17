@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="dashboard_image.png" alt="HR Analytics Dashboard" width="900">
+  <img src="HR_Attrition_Dashboard_image.PNG" alt="HR Analytics Dashboard" width="900">
 </p>
 
 <p align="center">
@@ -95,7 +95,7 @@ An interactive Power BI dashboard that shows **where** employee attrition is hig
 |---|---|
 | `Hr_Analytics_Dashboard.pbix` | Power BI dashboard (open in Power BI Desktop) |
 | `HR_Attrition_Raw_Data.csv` | Raw dataset |
-| `dashboard_image.png` | Dashboard screenshot |
+| `HR_Attrition_Dashboard_image.PNG` | Dashboard screenshot |
 
 ---
 
